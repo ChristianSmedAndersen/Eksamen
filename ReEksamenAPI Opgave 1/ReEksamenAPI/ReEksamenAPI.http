@@ -1,0 +1,6 @@
+@ReEksamenAPI_HostAddress = http://localhost:5265
+
+GET {{ReEksamenAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
